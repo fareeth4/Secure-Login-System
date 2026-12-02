@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+</head>
+<body>
+
+    <h1>Welcome, {{ username }}!</h1>
+
+    <h3>Login Successful</h3>
+
+    <p>You are now inside your secure dashboard.</p>
+
+    <form method="POST" action="{{ url_for('logout') }}">
+
+        <input type="hidden" name="csrf_token"
+               value="{{ csrf_token() }}">
+
+        <button type="submit">Logout</button>
+
+    </form>
+
+</body>
+</html>
